@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_home_my_location"
+        android:title="My Location"
+        app:showAsAction="always"
+        android:icon="@drawable/my_location"/>
+    <item
+        android:id="@+id/menu_home_profile"
+        android:title="Profile"
+        app:showAsAction="always"
+        android:icon="@drawable/profile"/>
+
+    <item
+        android:id="@+id/menu_home_setting"
+        android:title="setting"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_home_contacts"
+        android:title="contacts"
+        app:showAsAction="never"  />
+
+    <item
+        android:id="@+id/menu_home_bluetooth"
+        android:title="bluetooth"
+        app:showAsAction="never"
+    <item
+        android:id="@+id/menu_home_logout"
+        android:title="Logout"
+        app:showAsAction="never" />
+</menu>

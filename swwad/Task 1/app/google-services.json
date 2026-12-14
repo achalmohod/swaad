@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "236200352819",
+    "project_id": "internet-of-things-391fd",
+    "storage_bucket": "internet-of-things-391fd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236200352819:android:911ff0f61ac97b39d75746",
+        "android_client_info": {
+          "package_name": "com.achal.internetofthings"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "236200352819-82btqbvch8pk2pdnppvi2kf13qlkhpqe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx8hiMJD1vxGDEwukMmiyAVNx5tQKn-3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "236200352819-82btqbvch8pk2pdnppvi2kf13qlkhpqe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
